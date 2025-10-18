@@ -1,11 +1,11 @@
-import pic2 from "../assets/images/devpic.jpg";
+import pic2 from "../assets/images/pic2.png";
 import { ComputerIcon, SquareCheckIcon, TimerIcon } from "lucide-react";
 import Services from "./Services";
 function About() {
   return (
     <>
-      <div className="flex justify-between space-x-28 px-28 py-12 ">
-        <div className="w-[100%] h-[550px] overflow-hidden rounded-2xl ">
+      <div className="flex justify-between space-x-28 px-28 py-12 h-[650px] bg-pink-50 rounded-tr-[300px] mt-8 ">
+        <div className="w-[100%] h-[550px] overflow-hidden rounded-full ">
           <img
             src={pic2}
             alt="Franck Bilo'o"

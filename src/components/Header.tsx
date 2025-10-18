@@ -1,9 +1,9 @@
-import pic2 from "../assets/images/devpic.jpg";
+import pic2 from "../assets/images/pic2.png";
 import About from "./About";
 function Header() {
   return (
     <>
-      <div className="flex justify-between space-x-28 px-28 py-12 h-[650px] bg-amber-50 rounded-b-xl">
+      <div className="flex justify-between space-x-28 px-28 py-12 h-[650px] bg-pink-50 rounded-bl-[300px] mb-6">
         <div className="flex flex-col space-y-4">
           <h1>⚡Hello!, I'am a</h1>
           <p className="text-8xl font-bold">FullStack Developer</p>
@@ -17,7 +17,7 @@ function Header() {
             Download CV
           </button>
         </div>
-        <div className="w-[100%] h-[550px] overflow-hidden rounded-2xl ">
+        <div className="w-[100%] h-[550px] overflow-hidden rounded-full ">
           <img
             src={pic2}
             alt="Franck Bilo'o"
